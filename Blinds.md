@@ -12,3 +12,19 @@ Firmware: https://github.com/stefanbode/Sonoff-Tasmota
 * Edit platformio.ini
    - find upload_port = COM5
    - replace with proper COM port (eg. /dev/cu.usbserial-A105BLNZ)
+   - you can find this via PlatformIO > List Serial Ports
+* If flashing is succesfull open the serial monitor (PlatformIO > Serial Monitor)
+# Config
+* Browse to the IP-adress of the device
+* Configure > Configure Module
+   - Module type: 39 Sonoff Dual R2
+   - GPIO 0: 17 Button1
+   - GPIO 9: 18 Button2
+* Go to Console
+   - SETOPTION80 1 (Enable shutter support)
+   - SETOPTION14 1 (Set interlock mode for all relays)
+   - SETOPTION81 1 (enable INTERLOCK SPLIT)
+   - SETOPTION19 1 (Enable Home-Assistant automatic discovery)
+   - SHUTTEROPENDURATION 45 !!!!
+   - SHUTTERCLOSEDURATION 30 !!!!
+   - 
