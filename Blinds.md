@@ -1,5 +1,5 @@
 Firmware: https://github.com/stefanbode/Sonoff-Tasmota
-Flash
+# Flash
 * Download and extract
 * Open folder in Platformio
 * Edit /sonoff/sonoff_template.h
