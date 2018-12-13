@@ -1,6 +1,6 @@
 Firmware: https://github.com/stefanbode/Sonoff-Tasmota
 # Flash
-* Download and extract
+* Download and extract firmware
 * Open folder in Platformio
 * Edit /sonoff/sonoff_template.h
    - find the section "Sonoff Dual R2"
@@ -16,10 +16,12 @@ Firmware: https://github.com/stefanbode/Sonoff-Tasmota
 * If flashing is succesfull open the serial monitor (PlatformIO > Serial Monitor)
 # Config
 * Browse to the IP-adress of the device
-* Configure > Configure Module
+* Configuration > Configure Module
    - Module type: 39 Sonoff Dual R2
    - GPIO 0: 17 Button1
    - GPIO 9: 18 Button2
+* Configuration > Configure MQTT
+   - Topic: see Google sheets
 * Go to Console
    - SETOPTION80 1 (Enable shutter support)
    - SETOPTION14 1 (Set interlock mode for all relays)
@@ -27,4 +29,6 @@ Firmware: https://github.com/stefanbode/Sonoff-Tasmota
    - SETOPTION19 1 (Enable Home-Assistant automatic discovery)
    - SHUTTEROPENDURATION 45 !!!!
    - SHUTTERCLOSEDURATION 30 !!!!
-   - 
+   - PowerRetain 0
+   - ButtonRetain 0
+   - SwitchRetain 0
