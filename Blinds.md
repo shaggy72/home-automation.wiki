@@ -33,3 +33,6 @@ Firmware: https://github.com/stefanbode/Sonoff-Tasmota
    - ButtonRetain 0
    - SwitchRetain 0
    - you can define SWITCH1 and SWITCH2 to manually control the shutter. Please be aware that it might require to set SWITCHMODE1 4 and SWITCHMODE2 4 (inverse follow) to get a proper behavior
+# Cabling
+   - Connect Button0 on the circuitboard to OPEN the blinds
+   - Connect Button1 on the circuitboard to OPEN the blinds
