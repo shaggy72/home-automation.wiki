@@ -6,7 +6,7 @@ Firmware: https://github.com/stefanbode/Sonoff-Tasmota
    - find the section "Sonoff Dual R2"
    - replace "GPIO_KEY1, // GPIO10 Button on casing" with "0, // GPIO10 Button on the casing"
 * Edit /sonoff/my_user_config.h
-   - fill in SSID and MQTT
+   - fill in SSID and MQTT credentials
 * Delete platformio.ini
 * Rename platformio.ini_new to platformio.ini
 * Edit platformio.ini
