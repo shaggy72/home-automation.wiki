@@ -1,0 +1,1 @@
+![](http://fritzing.org/media/fritzing-repo/projects/h/hc-sr501-passive-infrared-sensor-pir/images/HC-SR501_pin.gif)
