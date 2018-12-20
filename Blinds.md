@@ -27,12 +27,16 @@ Firmware: https://github.com/stefanbode/Sonoff-Tasmota
    - SETOPTION14 1 (Set interlock mode for all relays)
    - SETOPTION81 1 (enable INTERLOCK SPLIT)
    - SETOPTION19 1 (Enable Home-Assistant automatic discovery)
-   - SHUTTEROPENDURATION 45 !!!!
-   - SHUTTERCLOSEDURATION 30 !!!!
+   - SHUTTEROPENDURATION 50
+   - SHUTTERCLOSEDURATION 48
    - PowerRetain 0
    - ButtonRetain 0
    - SwitchRetain 0
    - you can define SWITCH1 and SWITCH2 to manually control the shutter. Please be aware that it might require to set SWITCHMODE1 4 and SWITCHMODE2 4 (inverse follow) to get a proper behavior
-# Cabling
+# Wiring
    - Connect Button0 on the circuitboard to OPEN the blinds
-   - Connect Button1 on the circuitboard to OPEN the blinds
+   - Connect Button1 on the circuitboard to CLOSE the blinds
+   - Connect the brown wire to L OUT 0
+   - Connect the black wire to L OUT 1
+   - Connect the blue wire to N
+   - Connect the power to L IN and N
