@@ -8,3 +8,4 @@
 * Edit /sonoff/my_user_config.h
    - fill in SSID and MQTT credentials
 * If flashing is succesfull open the serial monitor (PlatformIO > Serial Monitor)
+* You can find the firmware.bin file in the subfolder where you downloaded the firmware "/.pioenvs/sonoff"
