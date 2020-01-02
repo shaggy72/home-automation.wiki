@@ -1,8 +1,7 @@
-Ga naar Developper Tools > Services
-Service: notify.mobile_app_iphone_van_micha
-Service data:
-
-{ "title": "HomeAssistant SS",
+Ga naar Developper Tools > Services<br/>
+Service: notify.mobile_app_iphone_van_micha<br/>
+Service data:<br/>
+`{ "title": "HomeAssistant SS",
   "message": "Alarm af zetten?",
   "data": {
     "push": {
@@ -10,4 +9,4 @@ Service data:
        "category": "ss_alarm",
     }
   }
-}
+}`
