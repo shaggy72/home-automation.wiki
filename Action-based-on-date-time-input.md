@@ -1,5 +1,5 @@
 configuration.yaml
-```
+`
 input_datetime:
   alarm_off_time:
     name: alarm afzetten op bepaalde tijd
